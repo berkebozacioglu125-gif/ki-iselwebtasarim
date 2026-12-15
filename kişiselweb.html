@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Berke Bozacıoğlu</title>
+    <style>
+
+        body {
+            background-color: #0f0a0a;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .sayfa {
+            width: 820px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .menu {
+            background-color: #171010;
+            border: 1px solid #291d1d;
+            padding: 12px 16px;
+            margin-bottom: 30px;
+        }
+
+        .menu a {
+            color: #9e9595;
+            text-decoration: none;
+            margin-right: 16px;
+            font-size: 14px;
+        }
+
+        .menu a:hover,
+        .menu a.aktif {
+            color: #ff3b30;
+            font-weight: bold;
+        }
+
+        
+        .giris {
+            background-color: #171010;
+            border: 1px solid #291d1d;
+            border-left: 4px solid #ff3b30;
+            padding: 28px;
+            margin-bottom: 30px;
+        }
+
+        .etiket {
+            color: #ff6b63;
+            background-color: #241212;
+            border: 1px solid #52201e;
+            padding: 4px 10px;
+            font-size: 12px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .giris h1 {
+            color: #ff3b30;
+            font-size: 40px;
+            margin: 0 0 10px 0;
+        }
+
+        .giris p {
+            color: #9e9595;
+            font-size: 15px;
+            margin: 0 0 20px 0;
+        }
+
+        .buton-kirmizi {
+            background-color: #ff3b30;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 16px;
+            font-size: 14px;
+            margin-right: 8px;
+            display: inline-block;
+        }
+
+        .buton-koyu {
+            background-color: #0f0a0a;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 16px;
+            font-size: 14px;
+            border: 1px solid #291d1d;
+            display: inline-block;
+        }
+
+        .icerik-bolumu {
+            background-color: #171010;
+            border: 1px solid #291d1d;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .icerik-bolumu h2 {
+            color: #ff3b30;
+            font-size: 22px;
+            margin: 0 0 12px 0;
+        }
+
+        .icerik-bolumu p {
+            color: #9e9595;
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .icerik-bolumu ul {
+            margin: 0;
+            padding-left: 20px;
+            color: #9e9595;
+            font-size: 14px;
+        }
+
+        .icerik-bolumu li {
+            margin-bottom: 8px;
+        }
+
+        .alt-bilgi {
+            text-align: center;
+            color: #635b5b;
+            font-size: 12px;
+            padding: 16px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sayfa">
+
+        <div class="menu">
+            <a href="#" class="aktif">Ana Sayfa</a>
+            <a href="#hakkimda">Hakkımda</a>
+            <a href="#egitim">Eğitim</a>
+            <a href="#yeteneklerim">Yeteneklerim</a>
+            <a href="#projelerim">Projelerim</a>
+            <a href="#sertifikalarim">Sertifikalarım</a>
+            <a href="#iletisim">İletişim</a>
+        </div>
+
+        <div class="giris">
+            <div class="etiket">Bilişim Teknolojileri</div>
+            <h1>Berke Bozacıoğlu</h1>
+            <p>16 yaşında, C#, SQL ve web geliştirme üzerine çalışan lise öğrencisi.</p>
+            <div>
+                <a href="#hakkimda" class="buton-kirmizi">Hakkımda</a>
+                <a href="#iletisim" class="buton-koyu">İletişim</a>
+            </div>
+        </div>
+
+        <div class="icerik-bolumu" id="hakkimda">
+            <h2>Hakkımda</h2>
+            <p>16 yaşındayım. C#, SQL ve web tasarımı ile ilgileniyor, öğrendiklerimi masaüstü ve veritabanı projelerine dönüştürüyorum.</p>
+        </div>
+
+        <div class="icerik-bolumu" id="egitim">
+            <h2>Eğitim</h2>
+            <p><strong>Lise (Devam Ediyor)</strong> - Bilişim Teknolojileri Alanı</p>
+        </div>
+
+        <div class="icerik-bolumu" id="yeteneklerim">
+            <h2>Yeteneklerim</h2>
+            <ul>
+                <li>C# (Windows Forms)</li>
+                <li>SQL / Veritabanı</li>
+                <li>HTML &amp; CSS</li>
+                <li>Temel Python, Java ve Arduino</li>
+            </ul>
+        </div>
+
+        <div class="icerik-bolumu" id="projelerim">
+            <h2>Projelerim</h2>
+            <ul>
+                <li><strong>Halı Saha Rezervasyon Otomasyonu:</strong> C# ve SQL rezervasyon takip uygulaması.</li>
+                <li><strong>Market Stok Takip Sistemi:</strong> Ürün stok yönetim programı.</li>
+                <li><strong>Kütüphane Projesi:</strong> Kitap ve üye kayıt otomasyonu.</li>
+            </ul>
+        </div>
+
+        <div class="icerik-bolumu" id="sertifikalarim">
+            <h2>Sertifikalarım</h2>
+            <ul>
+                <li>Sertifika / Eğitim 1</li>
+                <li>Sertifika / Eğitim 2</li>
+            </ul>
+        </div>
+
+        <div class="icerik-bolumu" id="iletisim">
+            <h2>İletişim</h2>
+            <ul>
+                <li><strong>E-posta:</strong> ornek@eposta.com</li>
+                <li><strong>GitHub:</strong> github.com/kullaniciadin</li>
+            </ul>
+        </div>
+
+        <div class="alt-bilgi">
+            Berke Bozacıoğlu
+        </div>
+
+    </div>
+
+</body>
+</html>
